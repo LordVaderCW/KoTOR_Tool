@@ -18,6 +18,7 @@ Namespace kotor_tool
             If lvResourceDetails IsNot Nothing Then AddHandler lvResourceDetails.SelectedIndexChanged, AddressOf PreviewListSelectionChanged
             modelPreviewMenu.MenuItems.Add(New MenuItem("Open MDL Viewer", AddressOf PreviewModelMenuClick))
             modelPreviewMenu.MenuItems.Add(New MenuItem("Send to 3DS Max", AddressOf SendModelToMax))
+            modelPreviewMenu.MenuItems.Add(New MenuItem("Send FX to Unreal Engine 5.6.1", AddressOf SendEffectToUnreal))
             AddHandler TreeView.MouseUp, AddressOf ShowModelPreviewMenu
             AddHandler lvResourceBrowser.MouseUp, AddressOf ShowModelPreviewMenu
             If lvResourceDetails IsNot Nothing Then AddHandler lvResourceDetails.MouseUp, AddressOf ShowModelPreviewMenu

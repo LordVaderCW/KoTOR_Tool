@@ -48,6 +48,8 @@ The standalone frmMDLPreview form is defined in frmMDLPreview.vb, with the stand
 
 ## Send to 3DS Max (2021)
 
+The adjacent **Send FX to Unreal Engine 5.6.1** action is implemented by `frmMain.UnrealFX.vb`. It uses archive-aware resource reads and MDLOps, stages emitter textures and source data under `working/UnrealFX`, registers a separate discovery pointer, and waits for a project-installed listener to create Niagara assets. Success retains the progress window for conversion warnings. See [Unreal FX](../Tools/Unreal/README.md) for installation, conversion limits and queue lifecycle.
+
 Working-directory cleanup has been removed from the Tools menu and model-export options, including its deletion routine. Open Working Directory remains available. Model extraction no longer clears the export directory before writing its output.
 
 The MDL context menu also calls frmMain.NWlisten.vb. It shares archive-aware resource reads with preview, stages ASCII MDL and textures under `Application.StartupPath\working\NWlisten\jobs`, and waits asynchronously for NWlisten import acknowledgement in frmProgressMeter. The sender registers its application directory in the 64-bit HKCU registry view so Max can discover it. Success closes automatically; failure stays readable with a close button, including an unwritable application folder (no user-profile fallback). Export assets persist for Max texture references. See ../Tools/3DSMax/NWListen/README.md for installation, queue lifecycle and validation.

@@ -175,6 +175,8 @@ The native viewer is `kotor_tool/WinForms/frmMDLPreview.vb`, a separate top-leve
 
 ## NWlisten bridge (2026-11-19)
 
+The separate [Unreal FX bridge](kotor_tool/Tools/Unreal/README.md) targets Unreal Engine 5.6.1. `frmMain.UnrealFX.vb` stages emitter MDL/MDX and textures for an editor Python plugin using Epic's Niagara conversion API. It creates new editable Niagara systems/materials/textures with explicit conversion reports. This pipeline has its own registry pointer and application-local queue and does not depend on Max. Current development branch: `treya/v1.0.3.5`.
+
 [ NWlisten ](kotor_tool/Tools/3DSMax/NWListen/README.md) adds an MDL context action for 3DS Max 2021. The frmMain.NWlisten.vb partial stages MDLOps output and textures into persistent jobs under `working\NWlisten` beside the application executable; a separately installed MAXScript listener discovers that directory through an HKCU registry pointer, imports with NWmax and acknowledges completion to the existing progress window. No changes to NWmax importer internals or game data are required.
 
 NWlisten now resets controllers only on the newly imported nodes and removes generated rest-pose jumps between animation clips before acknowledging completion. Clip endpoints are preserved using Max's own key insertion; see its guide for validation and the separate war-droid death-track limitation.

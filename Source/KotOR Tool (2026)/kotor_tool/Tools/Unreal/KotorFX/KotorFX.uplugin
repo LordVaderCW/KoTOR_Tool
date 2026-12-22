@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "KotOR FX Listener",
+  "Description": "Import KotOR emitter models as editable Niagara systems. Target: Unreal Engine 5.6.1.",
+  "Category": "Editor",
+  "CanContainContent": true,
+  "EnabledByDefault": false,
+  "Plugins": [
+    {"Name": "PythonScriptPlugin", "Enabled": true},
+    {"Name": "EditorScriptingUtilities", "Enabled": true},
+    {"Name": "Niagara", "Enabled": true},
+    {"Name": "CascadeToNiagaraConverter", "Enabled": true}
+  ]
+}

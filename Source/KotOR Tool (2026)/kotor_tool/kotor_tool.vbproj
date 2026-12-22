@@ -131,6 +131,9 @@
     <Compile Include="WinForms\frmMain.DialogueMetadata.vb">
       <DependentUpon>frmMain.vb</DependentUpon>
     </Compile>
+    <Compile Include="WinForms\frmMain.UnrealFX.vb">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </Compile>
     <Compile Include="WinForms\frmMain.NWlisten.vb">
       <DependentUpon>frmMain.vb</DependentUpon>
       <SubType>Form</SubType>
@@ -1549,6 +1552,11 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Include="Tools\3DSMax\README.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Tools\Unreal\KotorFX\KotorFX.uplugin;Tools\Unreal\KotorFX\Content\Python\*.py;Tools\Unreal\README.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>
